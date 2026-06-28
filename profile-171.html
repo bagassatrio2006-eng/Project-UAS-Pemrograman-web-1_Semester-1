@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neochi - Profile Web</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Nunito', sans-serif; }
+        body { 
+            background-color: #FBF9F1; color: #000000; 
+            display: flex; flex-direction: column; min-height: 100vh; 
+        }
+
+        header {
+            background-color: #a87048; color: white; padding: 20px 8%;
+            display: flex; justify-content: space-between; align-items: center;
+            position: sticky; top: 0; z-index: 999; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+        nav { display: flex; gap: 25px; }
+        nav a {
+            color: rgba(255, 255, 255, 0.85); text-decoration: none;
+            font-weight: 600; font-size: 16px; transition: 0.3s; padding-bottom: 5px;
+        }
+        nav a:hover, nav a.active-nav { color: #ffffff; border-bottom: 2px solid white; }
+
+        .aesthetic-section {
+            background-color: #F2EFE5; padding: 80px 8%; text-align: center;
+            flex: 1; animation: fadeIn 0.8s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .section-title { font-size: 34px; font-weight: 800; margin-bottom: 20px; color: #C08552; }
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        
+        .portfolio-card {
+            background: #ffffff; padding: 35px 30px; border-radius: 16px; 
+            box-shadow: 0 8px 24px rgba(149, 157, 165, 0.1); text-align: left; 
+            transition: all 0.4s ease; border-top: 5px solid #C08552;
+        }
+        .portfolio-card:hover { transform: translateY(-12px); box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); }
+        .portfolio-card h4 { font-size: 22px; margin-bottom: 12px; color: #8C5A3C; }
+        .portfolio-card p { color: #697A76; font-size: 15px; line-height: 1.6; }
+
+        footer {
+            background-color: #3a2320; color: #fefefe; text-align: center;
+            padding: 20px; font-weight: 600; font-size: 15px; letter-spacing: 0.5px;
+            width: 100%; margin-top: auto; /* Ini kunci agar footer mentok di bawah */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Neochi</h1>
+        <nav>
+            <a href="home-171.html">Beranda</a>
+            <a href="profile-171.html" class="active-nav">Profile</a>
+            <a href="transaksi-171.html">Transaksi</a>
+            <a href="index.html">Login</a>
+        </nav>
+    </header>
+     <section id="profile">
+    <div class="aesthetic-section">
+        <h2 class="section-title">Neochi</h2>
+        <p style="color: #1A3636; font-weight: bold; font-size: 21px; margin-bottom: 7px; text-align: center;">
+        Aplikasi Web Rental Mobil</p>
+        <p style="color: #697A76; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.7; font-size: 17px; text-align: justify;">
+            Aplikasi <b>Neochi</b> ini dirancang sebagai proyek akhir untuk mempermudah manajemen transaksi penyewaan mobil. 
+            Sistem ini memungkinkan pencatatan jenis Mobil, durasi penyewaan, serta kalkulasi biaya secara otomatis.
+        </p>
+     </section>
+        <div class="portfolio-grid">
+            <div class="portfolio-card">
+                <img src="Koenigsegg Naked Carbon Regera.jpg" alt="Toyota Avanza" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>Koenigsegg Regera</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 500.000 / hari</p>
+                <p><b>Kecocokan:</b> Car Sport berkapasitas 2 penumpang. Mobil ini sangat cocok untuk perjalanan jarak jauh di jalan tol atau jalan bebas hambatan</p>
+            </div>
+            
+            <div class="portfolio-card">
+                <img src="Bugatti Chiron Super Sport 300+_ 490 km_h, maintenant en série - TopGear.jpg" alt="Honda Brio" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>Bugatti Chiron</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 250.000 / hari</p>
+                <p><b>Kecocokan:</b> Car Sport (2 penumpang). Mobil ini sangat cocok untuk pemilik yang ingin merasakan sensasi berkendara di batas kemampuan teknik manusia di trek lurus yang sangat panjang (seperti sirkuit uji coba Ehra-Lessien).</p>
+            </div>
+            
+            <div class="portfolio-card">
+                <img src="Mitsubishi Pajero Sport.jpg" alt="Mitsubishi Pajero" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>Mitsubishi Pajero</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 1.000.000 / hari</p>
+                <p><b>Kecocokan:</b> SUV Premium (7 penumpang). Tangguh dan mewah. Cocok untuk perjalanan jauh, medan jalan yang bervariasi (off-road ringan), hingga keperluan bisnis VIP.</p>
+            </div>
+            
+            <div class="portfolio-card">
+                <img src="mc laren.jpg" alt="Toyota Kijang Innova" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>McLaren W1</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 500.000 / hari</p>
+                <p><b>Kecocokan:</b> hyper Car (2 penumpang).Mobil ini sangat cocok bagi kolektor atau pengemudi ahli yang mencari kepuasan berkendara paling murni, presisi, dan menantang, bukan sekadar mobil yang bisa melaju cepat secara otomatis.</p>
+            </div>
+            
+            <div class="portfolio-card">
+                <img src="Nissan Livina.jpg" alt="Nissan Livina" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>Nissan Livina</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 350.000 / hari</p>
+                <p><b>Kecocokan:</b> MPV (7 penumpang). Dikenal dengan kenyamanan mengemudi bak sedan. Cocok untuk jalan-jalan santai keluarga di akhir pekan dengan bantingan suspensi yang empuk.</p>
+            </div>
+            
+            <div class="portfolio-card">
+                <img src="The Pagani Huayra.jpg" alt="Honda Civic" style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;">
+                <h4>Pagani Huayra</h4>
+                <p style="margin-bottom: 8px;"><b>Warna Tersedia:</b> Hitam, Silver, Putih</p>
+                <p style="margin-bottom: 8px;"><b>Harga Sewa:</b> Rp 1.200.000 / hari</p>
+                <p><b>Kecocokan:</b> Hyper Car (2 penumpang). Mobil ini sangat cocok bagi pengemudi yang ingin merasakan sensasi berkendara yang dramatis. Suara desisan turbo (sering dijuluki turbo sneeze) yang terdengar tepat di belakang telinga digabungkan dengan raungan mesin V12 memberikan pengalaman berkendara yang sangat teatrikal.</p>
+            </div>
+        </div> </div> 
+        <footer>
+        <p>Bagas Satrio Wibowo | 251011750171</p>
+    </footer>
+</body>
+</html>
